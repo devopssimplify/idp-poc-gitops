@@ -13,8 +13,8 @@ metadata:
     backstage.io/kubernetes-id: config-agent-cn580005
   annotations:
     renaissance.io/tech: go
-    renaissance.io/ci-run: https://github.com/devopssimplify/config-agent-cn580005/actions/runs/47665859838
-    renaissance.io/commit: 90e02dd8c5770d5d40150422e678cffdf451d44a
+    renaissance.io/ci-run: https://github.com/renaissance-apps/config-agent-cn580005/actions/runs/47917755179
+    renaissance.io/commit: 92e59d843b6122cff7ec339df22448d9c40aec6e
 spec:
   replicas: 1
   selector:
@@ -37,7 +37,7 @@ spec:
           type: RuntimeDefault
       containers:
         - name: config-agent-cn580005
-          image: us-central1-docker.pkg.dev/project-3aabf83d-5860-4c8a-bb6/apps/config-agent-cn580005@sha256:820cd3fded1bff1c5eb2e497dbf464035405a5c4db66465f6ad775758d47fb7b
+          image: us-central1-docker.pkg.dev/project-3aabf83d-5860-4c8a-bb6/apps/config-agent-cn580005@sha256:82f1f19cabc77cb41003e79483b18c867b116874dcdc09a7d8d88ee4ddb5cc53
           ports:
             - containerPort: 8080
           env:
