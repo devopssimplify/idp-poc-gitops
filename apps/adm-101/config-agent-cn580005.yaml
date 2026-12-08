@@ -3,7 +3,7 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: config-agent-cn580005
-  namespace: cn580005
+  namespace: adm-101
   labels:
     app: config-agent-cn580005
     team: platform
@@ -45,11 +45,11 @@ spec:
               value: "8080"
           resources:
             requests:
-              cpu: 20m
-              memory: 32Mi
+              cpu: 100m
+              memory: 128Mi
             limits:
               cpu: 200m
-              memory: 96Mi
+              memory: 128Mi
           securityContext:
             allowPrivilegeEscalation: false
             capabilities:
@@ -71,7 +71,7 @@ apiVersion: v1
 kind: Service
 metadata:
   name: config-agent-cn580005
-  namespace: cn580005
+  namespace: adm-101
   labels:
     app: config-agent-cn580005
     managed-by: idp
